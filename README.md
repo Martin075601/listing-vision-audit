@@ -7,6 +7,8 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-FF4500.svg)](https://www.python.org/)
 [![Offline Apple Silicon MLX](https://img.shields.io/badge/MLX--VLM-Offline%20%240-111111.svg)](https://github.com/Blaizzy/mlx-vlm)
 
+**Video walkthrough**: [YouTube](https://www.youtube.com/watch?v=5sXM2awAguI) (English) · [Bilibili](https://www.bilibili.com/video/BV1XgU7zgEcN/) (中文) · More on [X](https://x.com/MartinCat754)
+
 ---
 
 ## Real 50-Listing Public Benchmark Receipt
