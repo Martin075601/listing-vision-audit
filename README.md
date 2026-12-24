@@ -1,5 +1,12 @@
 # listing-vision-audit
 
+> **Moved / 已迁移 (2026-12-24):** This project has been consolidated into the unified open-source Amazon seller tools monorepo:
+> - Source: https://github.com/Martin075601/amazon-seller-tools/tree/main/listing-vision-audit
+> - Tools hub: https://martin075601.github.io/amazon-seller-tools/
+>
+> This repository is archived and read-only. Please use the monorepo for updates.
+
+
 > **Free, local, zero-lock-in multimodal product hero-image auditor for ecommerce sellers.**
 > Combines deterministic **Pillow/NumPy optical pixel geometry** + **blind Vision-Language Model (VLM) inspection** (image-only, ZERO title/bullet text) to surface what AI shopping search (Amazon Rufus, Google Lens, visual search) actually sees — and misses — on your hero images.
 
